@@ -1,0 +1,5 @@
+
+{
+  "name": "AI Crypto Trading Assistant",
+  "description": "A dashboard to visualize AI-generated crypto trading signals and order payloads, providing real-time market analysis and insights. This is a frontend simulation and does not connect to real exchanges or execute trades."
+}
